@@ -1,6 +1,19 @@
+# Zur Idee des aktuellen Lernpfads 1.0
+Dieser Lernpfad entstand im wesentlichen spontan zwischen Weihnachten und Neujahr 2019. Er sollte ein leichtgewichtiger Ansatz für die LV 1871 werden, um das Thema Prozessmodellierung mit dem Vehikel [lernOS](www.lernos.org) in die Breite des Unternehmens zu tragen. Angetrieben wurde ich von unserer Vision BPMN als die zukünftige Sprache zwischen Fachbereich & IT zu etablieren. Da mir von Anfang an klar war, den Lernpfad an die Community zu geben, habe ich alles möglichst generisch gehalten. 
+
+## Unterschiedliche Lernpfade für verschiedene Lernstufen 
+Der Lernpfad 1.0 möchte bewusst ein breites Publikum (alle Lernstufen) ansprechen. Daher weisen die Katas derzeit eine steile Lernkurve aus. Sollte sich in der Praxis zeigen, dass es einen Bedarf an einer Aufteilung (Beginner-Fortgeschritten-Experte) gibt, könnte man dies umsetzen
+
+## Trennung von BPMN und DMN
+Beide Themen für sich können jeweils einen eigenen Lernpfad befüllen. DMN ist noch nicht ganz so populär wir BPMN, allerdings verwenden die Unternehmen zunehmend diese Methode zur automatisierung & Komplexitätsreduzierung Ihrer Diagramme.
+
 # Katas
+
+## BPMN
+Übungen, die aufeinander aufbauen und eine spannende Geschichte erzählen (Relevanz & Kontext schaffen)
 
 ## DMN
 Ein vorgegebenes BPMN Diagramm mit vielen kaskadierenden Gateways. Die Aufgabe ist es, das BPMN durch die Nutzung von DMN stark zu vereinfachen 
 
-# sss
+# LV 1871 intern
+Nutzung der 
