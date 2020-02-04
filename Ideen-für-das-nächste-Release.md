@@ -19,3 +19,5 @@ Ein vorgegebenes BPMN Diagramm mit vielen kaskadierenden Gateways. Die Aufgabe i
 
 # LV 1871 intern
 * Nutzung der Camunda.io
+
+# Kata 8 - Als Ergebnis soll genau eine Entscheidungstabelle rauskommen. Die Lernunterlagen sind allerdings sehr umfangreich und beinhalten auch weit mehr als die Notation von Entscheidungstabellen.  Daher sollten wir Kata/Lernunterlagen nochmal entzerren. Vielleicht in der nächsten Version eine zusätzliche/alternative Kata einführen?
