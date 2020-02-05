@@ -6,6 +6,7 @@ Dieser Lernpfad entstand im wesentlichen spontan zwischen Weihnachten und Neujah
 ## Eine Scetchnote zum Aufbau des Lernpfades
 * Trennung Lerninhalt & Übungsinhalt (KATA)
 * Trennung von BPMN und DMN
+
 TIP: Eine horizontale (breiter als höher) Sketchnote begünstigt die Einbettung. (Zeilenumbruch)
 
 ## Unterschiedliche Lernpfade für verschiedene Lernstufen 
