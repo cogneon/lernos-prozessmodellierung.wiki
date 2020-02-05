@@ -3,6 +3,11 @@ Dieser Lernpfad entstand im wesentlichen spontan zwischen Weihnachten und Neujah
 
 # Zu Ideen des **nächsten** Releases
 
+## Eine Scetchnote zum Aufbau des Lernpfades
+* Trennung Lerninhalt & Übungsinhalt (KATA)
+* Trennung von BPMN und DMN
+TIP: Eine horizontale (breiter als höher) Sketchnote begünstigt die Einbettung. (Zeilenumbruch)
+
 ## Unterschiedliche Lernpfade für verschiedene Lernstufen 
 Der Lernpfad 1.0 möchte bewusst ein breites Publikum (alle Lernstufen) ansprechen. Daher weisen die Katas derzeit eine steile Lernkurve aus. Sollte sich in der Praxis zeigen, dass es einen Bedarf an einer Aufteilung (Beginner-Fortgeschritten-Experte) gibt, könnte man dies umsetzen
 
