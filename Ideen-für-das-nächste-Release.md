@@ -16,6 +16,9 @@ Der Lernpfad 1.0 möchte bewusst ein breites Publikum (alle Lernstufen) ansprech
 Beide Themen für sich können jeweils einen eigenen Lernpfad befüllen. DMN ist noch nicht ganz so populär wir BPMN, allerdings verwenden die Unternehmen zunehmend diese Methode zur automatisierung & Komplexitätsreduzierung Ihrer Diagramme.
 
 ## Katas
+Allgemein:
+Straffen: Die Kata1 und Kata2 zusammenfassen. Dies wäre vor allem vor dem Hintergrund, dass man gleich bei der
+ersten Kata mit der Modellierung loslegen kann, sinnvoll. Ein reiner Theorieteil ist immer etwas fad. Vor allem wenn man sich wirklich zum ersten Mal mit diesem Thema beschäftigt, will man einfach loslegen und Modellierung lernt man einfach am besten durch doing.
 
 ### BPMN
 Übungen, die aufeinander aufbauen und eine spannende Geschichte erzählen (Relevanz & Kontext schaffen)
